@@ -1,0 +1,15 @@
+{
+  "name": "vertice-racing",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Vértice · Puente UDP y WebSocket para F1 25 y 26",
+  "scripts": {
+    "start": "node bridge.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
