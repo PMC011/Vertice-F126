@@ -1,0 +1,29 @@
+app = "vertice-f126"
+primary_region = "mad"
+
+[build]
+
+[env]
+  PORT = "8080"
+  UDP_PORT = "20777"
+
+[[services]]
+  protocol = "tcp"
+  internal_port = 8080
+  auto_stop_machines = "off"
+  auto_start_machines = true
+
+  [[services.ports]]
+    port = 80
+    handlers = ["http"]
+
+  [[services.ports]]
+    port = 443
+    handlers = ["tls", "http"]
+
+[[services]]
+  protocol = "udp"
+  internal_port = 20777
+
+  [[services.ports]]
+    port = 20777
